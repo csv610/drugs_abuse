@@ -7,6 +7,8 @@
 \usepackage{enumitem}
 \usepackage{booktabs}
 \usepackage{array}
+\usepackage{graphicx}
+\usepackage{eso-pic}
 \usepackage{xcolor}
 \hypersetup{colorlinks=true,linkcolor=blue!50!black,urlcolor=blue!50!black}
 \setlist{nosep,leftmargin=*}
@@ -18,6 +20,15 @@
 
 \begin{document}
 \frontmatter
+\hypersetup{pageanchor=false}
+\thispagestyle{empty}
+\AddToShipoutPictureBG*{%
+  \AtPageLowerLeft{%
+    \includegraphics[width=\paperwidth,height=\paperheight]{cover.jpg}%
+  }%
+}
+\null\clearpage
+\hypersetup{pageanchor=true}
 \maketitle
 \chapter*{About This Book}
 This book is an educational overview, organized around the substance topics in the National Institute on Drug Abuse (NIDA) Drugs A to Z resource. It is not a diagnostic tool or a substitute for medical care. Effects vary with the substance, dose, route, health, and other substances used. Products sold outside regulated medical channels may contain unexpected ingredients or strengths.
@@ -198,6 +209,9 @@ Start with a primary-care doctor, addiction specialist, community health clinic,
 \appendix
 \chapter[Field Identification and Testing Reference]{Field Identification, Testing Limits, and First-Responder Reference}
 \input{appendix_identification}
+
+\chapter[Primary Health Provider Reference]{Quick Reference for Primary Health Providers}
+\input{appendix_providers}
 
 \backmatter
 \chapter*{Sources and Further Reading}
