@@ -6,6 +6,8 @@
 
 **A public-health guide to commonly misused substances** — written in clear, plain English for educators, families, community readers, first responders, and primary health providers.
 
+**Author:** Chaman Singh Verma
+
 The current compiled edition ([`drugs_abuse.pdf`](drugs_abuse.pdf)) is **163 pages** and covers **49 substance topics** organized around the National Institute on Drug Abuse (NIDA) *Drugs A to Z* scope, plus framing chapters and two practical appendices.
 
 > **Educational Disclaimer:** This book is an educational overview, not a diagnostic tool, prescribing manual, forensic protocol, or substitute for professional medical care. In a medical emergency, call local emergency services immediately (**112** or **108** in India).
