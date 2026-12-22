@@ -1,6 +1,6 @@
 # Drugs of Abuse
 
-![Drugs of Abuse — A Public-Health Guide to Commonly Misused Substances](cover.jpg)
+![Drugs of Abuse — A Public-Health Guide to Commonly Misused Substances](drugs_of_abuse_cover.jpg)
 
 **A public-health guide to commonly misused substances** — written in clear, plain English for educators, families, community readers, first responders, and primary health providers.
 
@@ -74,7 +74,7 @@ Each of the 49 substance chapters in [`chapters/`](chapters/) uses the following
 .
 ├── drugs_abuse.tex              # Main LaTeX book file
 ├── drugs_abuse.pdf              # Compiled PDF (163 pages, includes front cover)
-├── cover.jpg                    # Front cover image (US Letter format)
+├── drugs_of_abuse_cover.jpg     # Front cover image (US Letter format)
 ├── appendix_identification.tex  # Appendix A: Field identification & testing limits
 ├── appendix_providers.tex       # Appendix B: Primary health provider quick reference
 ├── chapters/                    # 49 substance chapter .tex files (plus draft notes)
