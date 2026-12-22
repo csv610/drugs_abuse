@@ -5,6 +5,7 @@
 \usepackage{microtype}
 \usepackage{hyperref}
 \usepackage{enumitem}
+\usepackage{tocloft}
 \usepackage{booktabs}
 \usepackage{array}
 \usepackage{graphicx}
@@ -13,6 +14,7 @@
 \hypersetup{colorlinks=true,linkcolor=blue!50!black,urlcolor=blue!50!black}
 \setlist{nosep,leftmargin=*}
 \setcounter{tocdepth}{1}
+\setlength{\cftbeforechapskip}{2pt}
 
 \title{Drugs of Abuse\\\large A public-health guide to commonly misused substances}
 \author{Chaman Singh Verma}
@@ -56,20 +58,17 @@ Drug misuse includes taking a medication differently from how it was prescribed,
 
 Risk is shaped by biology, development, mental health, environment, access, and the substance itself. No single symptom proves a substance use disorder. Common signs include loss of control, craving, continued use despite harm, and disruption of work, school, relationships, or health. A qualified professional can assess the full picture.
 
+\chapter{3,4-Methylenedioxymethamphetamine}
+\input{chapters/mdma}
+
 \chapter{Alcohol}
 \input{chapters/alcohol}
 
-\chapter{Prescription Stimulants}
-\input{chapters/prescription_stimulants}
-
-\chapter{Steroids (Anabolic)}
-\input{chapters/steroids_anabolic}
+\chapter{Alfentanil}
+\input{chapters/alfentanil}
 
 \chapter{Ayahuasca}
 \input{chapters/ayahuasca}
-
-\chapter{DMT}
-\input{chapters/dmt}
 
 \chapter{Barbiturates and Other Sedatives}
 \input{chapters/barbiturates_and_other_sedatives}
@@ -77,11 +76,32 @@ Risk is shaped by biology, development, mental health, environment, access, and 
 \chapter{Benzodiazepines and Sleep Medicines}
 \input{chapters/benzodiazepines_and_sleep_medicines}
 
+\chapter{Buprenorphine}
+\input{chapters/buprenorphine}
+
+\chapter{Butorphanol}
+\input{chapters/butorphanol}
+
 \chapter{Cocaine}
 \input{chapters/cocaine}
 
-\chapter{GHB}
+\chapter{Codeine}
+\input{chapters/codeine}
+
+\chapter{Diamorphine (Heroin)}
+\input{chapters/diamorphine_heroin}
+
+\chapter{Fentanyl}
+\input{chapters/fentanyl}
+
+\chapter{Gamma-Hydroxybutyrate}
 \input{chapters/ghb}
+
+\chapter{Hydrocodone}
+\input{chapters/hydrocodone}
+
+\chapter{Hydromorphone}
+\input{chapters/hydromorphone}
 
 \chapter{Inhalants}
 \input{chapters/inhalants}
@@ -95,98 +115,68 @@ Risk is shaped by biology, development, mental health, environment, access, and 
 \chapter{Kratom}
 \input{chapters/kratom}
 
-\chapter{Morphine}
-\input{chapters/morphine}
-
-\chapter{Codeine}
-\input{chapters/codeine}
-
-\chapter{Hydrocodone}
-\input{chapters/hydrocodone}
-
-\chapter{Oxycodone}
-\input{chapters/oxycodone}
-
-\chapter{Hydromorphone}
-\input{chapters/hydromorphone}
-
-\chapter{Oxymorphone}
-\input{chapters/oxymorphone}
-
-\chapter{Buprenorphine}
-\input{chapters/buprenorphine}
-
-\chapter{Fentanyl}
-\input{chapters/fentanyl}
-
-\chapter{Nitazenes}
-\input{chapters/nitazenes}
-
-\chapter{Remifentanil}
-\input{chapters/remifentanil}
-
-\chapter{Sufentanil}
-\input{chapters/sufentanil}
-
-\chapter{Alfentanil}
-\input{chapters/alfentanil}
-
-\chapter{Methadone}
-\input{chapters/methadone}
-
-\chapter{Tramadol}
-\input{chapters/tramadol}
-
-\chapter{Tapentadol}
-\input{chapters/tapentadol}
-
-\chapter{Pethidine}
-\input{chapters/pethidine}
-
-\chapter{Pentazocine}
-\input{chapters/pentazocine}
-
-\chapter{Nalbuphine}
-\input{chapters/nalbuphine}
-
-\chapter{Butorphanol}
-\input{chapters/butorphanol}
-
-\chapter{Diamorphine (Heroin)}
-\input{chapters/diamorphine_heroin}
-
-\chapter{Opium}
-\input{chapters/opium}
-
-\chapter{LSD}
+\chapter{Lysergic Acid Diethylamide}
 \input{chapters/lsd}
 
 \chapter{Marijuana (Cannabis)}
 \input{chapters/marijuana_cannabis}
 
-\chapter{MDMA (Ecstasy/Molly)}
-\input{chapters/mdma}
-
 \chapter{Mescaline (Peyote)}
 \input{chapters/mescaline_peyote}
+
+\chapter{Methadone}
+\input{chapters/methadone}
 
 \chapter{Methamphetamine}
 \input{chapters/methamphetamine}
 
-\chapter{Over-the-Counter Medicines---Dextromethorphan (DXM)}
+\chapter{Morphine}
+\input{chapters/morphine}
+
+\chapter{N,N-Dimethyltryptamine}
+\input{chapters/dmt}
+
+\chapter{Nalbuphine}
+\input{chapters/nalbuphine}
+
+\chapter{Nitazenes}
+\input{chapters/nitazenes}
+
+\chapter{Opium}
+\input{chapters/opium}
+
+\chapter{Over-the-Counter Medicines---Dextromethorphan}
 \input{chapters/over_the_counter_medicines_dextromethorphan}
 
 \chapter{Over-the-Counter Medicines---Loperamide}
 \input{chapters/over_the_counter_medicines_loperamide}
 
-\chapter{PCP}
+\chapter{Oxycodone}
+\input{chapters/oxycodone}
+
+\chapter{Oxymorphone}
+\input{chapters/oxymorphone}
+
+\chapter{Pentazocine}
+\input{chapters/pentazocine}
+
+\chapter{Pethidine}
+\input{chapters/pethidine}
+
+\chapter{Phencyclidine}
 \input{chapters/pcp}
 
 \chapter{Prescription Opioids}
 \input{chapters/prescription_opioids}
 
+\chapter{Prescription Stimulants}
+\input{chapters/prescription_stimulants}
+
 \chapter{Psilocybin}
 \input{chapters/psilocybin}
+
+\chapter{Remifentanil}
+\input{chapters/remifentanil}
 
 \chapter{Rohypnol (Flunitrazepam)}
 \input{chapters/rohypnol_flunitrazepam}
@@ -194,14 +184,26 @@ Risk is shaped by biology, development, mental health, environment, access, and 
 \chapter{Salvia}
 \input{chapters/salvia}
 
+\chapter{Steroids (Anabolic)}
+\input{chapters/steroids_anabolic}
+
+\chapter{Sufentanil}
+\input{chapters/sufentanil}
+
 \chapter{Synthetic Cannabinoids}
 \input{chapters/synthetic_cannabinoids}
 
 \chapter{Synthetic Cathinones (``Bath Salts'')}
 \input{chapters/synthetic_cathinones}
 
+\chapter{Tapentadol}
+\input{chapters/tapentadol}
+
 \chapter{Tobacco and Nicotine}
 \input{chapters/tobacco_and_nicotine}
+
+\chapter{Tramadol}
+\input{chapters/tramadol}
 
 \chapter{Getting Help and Supporting Recovery}
 Start with a primary-care doctor, addiction specialist, community health clinic, or local de-addiction program. In India, you can call the toll-free National Drug De-addiction Helpline (\textbf{14446}), Tele-MANAS mental health support (\textbf{14416}, 24/7), or Childline (\textbf{1098}, for anyone under 18). For a medical emergency, call \textbf{112} or \textbf{108}. Be direct about what was used, how often, and any withdrawal or overdose history; this information helps keep care safe. If one treatment is not a fit, another may be. Family and friends can offer practical support while respecting the person's dignity and involving emergency services when needed.
