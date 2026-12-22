@@ -1,8 +1,6 @@
 # Drugs of Abuse
 
-<p align="center">
-  <img src="cover.jpg" alt="Drugs of Abuse — A Public-Health Guide to Commonly Misused Substances" width="420">
-</p>
+![Drugs of Abuse — A Public-Health Guide to Commonly Misused Substances](cover.jpg)
 
 **A public-health guide to commonly misused substances** — written in clear, plain English for educators, families, community readers, first responders, and primary health providers.
 
